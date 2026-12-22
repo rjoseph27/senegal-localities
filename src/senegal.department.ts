@@ -7,4 +7,9 @@ export enum SenegalDepartment {
   THIES = "THIES",
   PETITE_COTE = "PETITE_COTE",
   SAINT_LOUIS = "SAINT_LOUIS",
+  DIOURBEL = "DIOURBEL",
+  MBACKE = "MBACKE",
+  BAMBEY = "BAMBEY",
+  KAOLACK = "KAOLACK",
+  LOUGA = "LOUGA",
 }
